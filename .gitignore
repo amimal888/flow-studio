@@ -1,0 +1,63 @@
+# 认证文件（敏感信息，不要上传）
+cookies.json
+token.txt
+auth_token.txt
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# 输出文件
+outputs/
+*.jpg
+*.png
+*.mp4
+*.webm
+
+# 调试文件
+debug_*.json
+temp_*.jpg
+temp_*.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+
+# 临时文件
+temp_cookies.db
+
+# API 捕获文件（太大，不上传）
+tools/api_captures/
+api_capture_*.json
+api_key_interfaces.json
+
+# 其他项目
+Shuke/
+kvideo/
+web/
+
+# 测试文件
+test_*.html
+test_*.py
+diagnose_*.py
+verify_*.py

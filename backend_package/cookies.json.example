@@ -1,0 +1,9 @@
+{
+  "name": "example_cookie",
+  "value": "example_value",
+  "domain": ".google.com",
+  "path": "/",
+  "expires": 1735689600,
+  "secure": true,
+  "httpOnly": true
+}
